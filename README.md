@@ -4,3 +4,4 @@
 
 - `mahjong-slide/YYYY-MM-DD/` : 마작 슬라이드 개발일지 그림 (원본은 비공개 저장소 `2_app_puzzle_1`의 `docs/devlog/files/`)
 - `chamsae/YYYY-MM-DD/` : 참새 키우기 개발일지(MD)와 그림 (원본은 비공개 저장소 `1_app_bangchi_1`의 `docs/reports/`)
+- `food-diary/YYYY-MM-DD/` : 푸드다이어리 개발일지(MD)와 진척률 그림 (원본은 저장소 `food-diary`의 `docs/reports/`, 비공개 전환 예정)
