@@ -3,4 +3,4 @@
 벨로그 개발일지에 넣는 그림 모음. 그림 주소를 벨로그 MD에 바로 넣으려고 공개로 둔다.
 
 - `mahjong-slide/YYYY-MM-DD/` : 마작 슬라이드 개발일지 그림 (원본은 비공개 저장소 `2_app_puzzle_1`의 `docs/devlog/files/`)
-- `chamsae/YYYY-MM-DD/` : 참새 키우기 개발일지 그림 (원본은 비공개 저장소 `1_app_bangchi_1`의 `docs/reports/`)
+- `chamsae/YYYY-MM-DD/` : 참새 키우기 개발일지(MD)와 그림 (원본은 비공개 저장소 `1_app_bangchi_1`의 `docs/reports/`)
