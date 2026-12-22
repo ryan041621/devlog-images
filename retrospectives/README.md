@@ -1,0 +1,30 @@
+# AIO 5기 주간 회고록
+
+AIO 5th Bootcamp · Weekly Retrospectives
+
+## 교육 개요
+
+- 교육 시작일: 2026.12.02
+- 교육 과정: AI 멀티 에이전트 오케스트레이션 (AIO 5기)
+- 벨로그: [@ryana](https://velog.io/@ryana)
+- 누적 교육 일수: 15일 (공가 1일 포함)
+- 최종 업데이트: 2026.12.22
+
+## 주차별 회고록
+
+| 주차 | 교육 기간 | 주요 학습 내용 | 회고록 |
+|---|---|---|---|
+| 1주차 | 2026.12.02 ~ 12.08 | 생성형 AI, Python, Git | [week-01.md](./week-01.md) |
+| 2주차 | 2026.12.09 ~ 12.15 | GitHub, FastAPI, REST API | [week-02.md](./week-02.md) |
+| 3주차 | 2026.12.16 ~ 12.22 | LLM API, DB, SQL, Supabase | [week-03.md](./week-03.md) |
+
+## 누적 학습 기술
+
+`Python` · `Git` · `GitHub` · `FastAPI` · `REST API` · `uv` · `LLM API` · `SQL` · `PostgreSQL` · `Supabase`
+
+## 학습 기록 관리
+
+- 주차별 회고록에는 개인 학습 회고(1~5번)와 일자별 상세 교육과정(6번)을 기록한다.
+- 회고 내용은 작성자의 원문을 유지한다.
+- 교육과정은 벨로그 학습 기록을 기반으로 재구성한 것이며, 공식 교육과정이나 숙련도 평가와는 다를 수 있다.
+- 매주 `week-NN.md` 파일을 추가하고 이 README의 목차와 누적 학습 기술을 갱신한다.
