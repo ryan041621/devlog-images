@@ -2,6 +2,12 @@
 
 새 채팅에서는 첫 번째 프롬프트를 한 번 붙여 넣어 주세요. 이후에는 두 번째 프롬프트에서 일차만 바꾸면 됩니다. 120일차까지 [Day 13 마스터 이미지](./reference/master.png)와 [디자인 가이드](./STYLE_GUIDE.md)를 공통으로 사용합니다.
 
+## 일차별 썸네일 폴더
+
+[001-020](./001-020/) · [021-040](./021-040/) · [041-060](./041-060/) · [061-080](./061-080/) · [081-100](./081-100/) · [101-120](./101-120/)
+
+폴더는 20일 단위로 나누고, 파일명과 벨로그 주소에는 기존 일차 표기를 유지합니다.
+
 ## 1. 최초 설정 프롬프트
 
 ```text
@@ -11,10 +17,11 @@
 [120일 과정의 일차별 주소 규칙]
 - 1~99일차는 두 자리(01~99), 100~120일차는 세 자리(100~120)로 표기해줘.
 - Velog 주소와 이미지 파일명, 썸네일의 DAY 표기에 같은 번호를 사용해줘.
-- 7일차 → https://velog.io/@ryana/Day-07 → Bootcamp/Day-07.png
-- 16일차 → https://velog.io/@ryana/Day-16 → Bootcamp/Day-16.png
-- 100일차 → https://velog.io/@ryana/Day-100 → Bootcamp/Day-100.png
-- 120일차 → https://velog.io/@ryana/Day-120 → Bootcamp/Day-120.png
+- 일차가 속하는 20일 구간 폴더에 저장해줘. 폴더 이름은 001-020, 021-040, 041-060, 061-080, 081-100, 101-120이야.
+- 7일차 → https://velog.io/@ryana/Day-07 → Bootcamp/001-020/Day-07.png
+- 16일차 → https://velog.io/@ryana/Day-16 → Bootcamp/001-020/Day-16.png
+- 100일차 → https://velog.io/@ryana/Day-100 → Bootcamp/081-100/Day-100.png
+- 120일차 → https://velog.io/@ryana/Day-120 → Bootcamp/101-120/Day-120.png
 - 게시글이 없거나 본문을 읽을 수 없으면 썸네일 생성과 업로드를 멈추고 알려줘.
 
 [고정 디자인 기준]
@@ -58,7 +65,7 @@ https://raw.githubusercontent.com/ryan041621/devlog-images/main/Bootcamp/referen
 
 저장소: https://github.com/ryan041621/devlog-images
 브랜치: main
-저장 경로: Bootcamp/Day-{번호}.png
+저장 경로: Bootcamp/{구간}/Day-{번호}.png
 
 6. 작업 완료 후 이미지와 다운로드 링크 제공
 
