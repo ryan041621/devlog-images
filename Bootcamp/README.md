@@ -8,6 +8,26 @@
 
 폴더는 20일 단위로 나누고, 파일명과 벨로그 주소에는 기존 일차 표기를 유지합니다.
 
+## Day 01~15 벨로그 글과 썸네일
+
+| 일차 | 벨로그 글 | 썸네일 |
+| --- | --- | --- |
+| Day-01 | [AI 소개](https://velog.io/@ryana/Day-01) | [Day-01.png](./001-020/Day-01.png) |
+| Day-02 | [파이썬 환경 구성 및 실습](https://velog.io/@ryana/Day-02) | [Day-02.png](./001-020/Day-02.png) |
+| Day-03 | [파이썬 문법](https://velog.io/@ryana/Day-03) | [Day-03.png](./001-020/Day-03.png) |
+| Day-04 | [파이썬 반복문, 함수, 모듈](https://velog.io/@ryana/Day-04) | [Day-04.png](./001-020/Day-04.png) |
+| Day-05 | [파이썬 예외처리, 클래스, 객체 지향, Git](https://velog.io/@ryana/Day-05) | [Day-05.png](./001-020/Day-05.png) |
+| Day-06 | [GitHub, FastAPI](https://velog.io/@ryana/Day-06) | [Day-06.png](./001-020/Day-06.png) |
+| Day-07 | [FastAPI](https://velog.io/@ryana/Day-07) | [Day-07.png](./001-020/Day-07.png) |
+| Day-08 | [FastAPI](https://velog.io/@ryana/Day-08) | [Day-08.png](./001-020/Day-08.png) |
+| Day-09 | [비동기와 외부API 연동, 백엔드 구축 개념](https://velog.io/@ryana/Day-09) | [Day-09.png](./001-020/Day-09.png) |
+| Day-10 | [(결석-복습) PUT, PATCH, DELETE, JSON](https://velog.io/@ryana/Day-10) | [Day-10.png](./001-020/Day-10.png) |
+| Day-11 | [UV, 생성형 AI](https://velog.io/@ryana/Day-11) | [Day-11.png](./001-020/Day-11.png) |
+| Day-12 | [LLM, DB](https://velog.io/@ryana/Day-12) | [Day-12.png](./001-020/Day-12.png) |
+| Day-13 | [SQL](https://velog.io/@ryana/Day-13) | [Day-13.png](./001-020/Day-13.png) |
+| Day-14 | [FastAPI와 Supabase 연동](https://velog.io/@ryana/Day-14) | [Day-14.png](./001-020/Day-14.png) |
+| Day-15 | [Supabase](https://velog.io/@ryana/Day-15) | [Day-15.png](./001-020/Day-15.png) |
+
 ## 1. 최초 설정 프롬프트
 
 ```text
