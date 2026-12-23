@@ -1,6 +1,6 @@
 # 부트캠프 Velog 썸네일 프롬프트
 
-새 채팅에서는 첫 번째 프롬프트를 한 번 붙여 넣어 주세요. 이후에는 두 번째 프롬프트에서 일차만 바꾸면 됩니다. [Day 15 썸네일](./Day-15.png)을 함께 첨부하면 캐릭터와 구도를 참고하기 좋아요.
+새 채팅에서는 첫 번째 프롬프트를 한 번 붙여 넣어 주세요. 이후에는 두 번째 프롬프트에서 일차만 바꾸면 됩니다. 120일차까지 [Day 13 마스터 이미지](./reference/master.png)와 [디자인 가이드](./STYLE_GUIDE.md)를 공통으로 사용합니다.
 
 ## 1. 최초 설정 프롬프트
 
@@ -17,11 +17,12 @@
 - 120일차 → https://velog.io/@ryana/Day-120 → Bootcamp/Day-120.png
 - 게시글이 없거나 본문을 읽을 수 없으면 썸네일 생성과 업로드를 멈추고 알려줘.
 
-[기존 디자인 참고]
-https://github.com/ryan041621/devlog-images/tree/main/Bootcamp
-
-기존 Day-01.png ~ Day-15.png 이미지를 직접 확인하고
-동일한 시리즈처럼 디자인의 일관성을 유지해줘.
+[고정 디자인 기준]
+매번 아래 가이드를 읽고 Day 13 마스터를 직접 열어 이미지 편집 원본으로 사용해줘.
+https://github.com/ryan041621/devlog-images/blob/main/Bootcamp/STYLE_GUIDE.md
+https://raw.githubusercontent.com/ryan041621/devlog-images/main/Bootcamp/reference/master.png
+전날 결과물로 마스터를 대체하지 말고 일차, 제목, 주제 아이콘만 변경해줘.
+마스터가 열리지 않으면 생성을 멈추고 알려줘.
 
 [디자인 규칙]
 - 이미지 비율 16:9 가로형
@@ -50,9 +51,9 @@ https://github.com/ryan041621/devlog-images/tree/main/Bootcamp
 
 [작업 규칙]
 1. Velog 게시글 내용 분석
-2. 기존 GitHub 썸네일 디자인 확인
-3. 동일한 스타일로 썸네일 이미지 생성
-4. PNG 파일로 저장
+2. 디자인 가이드와 고정 마스터 확인
+3. 마스터에서 일차, 제목, 주제 아이콘만 편집
+4. 마스터와 비교 검수한 후 1600×900 PNG로 별도 저장
 5. 아래 GitHub 저장소에 커밋 및 푸시
 
 저장소: https://github.com/ryan041621/devlog-images
