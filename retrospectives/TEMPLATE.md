@@ -1,4 +1,4 @@
-![{월}월 {표지주차}주차 회고록](https://raw.githubusercontent.com/ryan041621/devlog-images/main/retrospectives/week-{NN}-cover.png)
+![{월}월 {표지주차}주차 회고록](https://raw.githubusercontent.com/ryan041621/devlog-images/main/retrospectives/{YYYY}-{MM}-week-{NN}-cover.png)
 
 ## {시작일 YYYY.MM.DD} ~ {종료일 YYYY.MM.DD} {누적주차}주({교육일수}일)
 - {일차1}일차 : https://velog.io/@ryana/Day-{DD1}
