@@ -8,7 +8,7 @@
 
 폴더는 20일 단위로 나누고, 파일명과 벨로그 주소에는 기존 일차 표기를 유지합니다.
 
-## Day 01~15 벨로그 글과 썸네일
+## Day 01~16 벨로그 글과 썸네일
 
 | 일차 | 벨로그 글 | 썸네일 |
 | --- | --- | --- |
@@ -27,6 +27,7 @@
 | Day-13 | [SQL](https://velog.io/@ryana/Day-13) | [Day-13.png](./001-020/Day-13.png) |
 | Day-14 | [FastAPI와 Supabase 연동](https://velog.io/@ryana/Day-14) | [Day-14.png](./001-020/Day-14.png) |
 | Day-15 | [Supabase](https://velog.io/@ryana/Day-15) | [Day-15.png](./001-020/Day-15.png) |
+| Day-16 | [Redis](https://velog.io/@ryana/Day-16) | [Day-16.png](./001-020/Day-16.png) |
 
 ## 1. 최초 설정 프롬프트
 
