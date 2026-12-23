@@ -1,3 +1,5 @@
+![12월 3주차 회고록](https://raw.githubusercontent.com/ryan041621/devlog-images/main/retrospectives/week-03-cover.png)
+
 ## 2026.12.16 ~ 2026.12.22 3주(5일)
 - 11일차 : https://velog.io/@ryana/Day-11
 - 12일차 : https://velog.io/@ryana/Day-12

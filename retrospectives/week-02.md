@@ -1,3 +1,5 @@
+![12월 2주차 회고록](https://raw.githubusercontent.com/ryan041621/devlog-images/main/retrospectives/week-02-cover.png)
+
 ## 2026.12.09 \~ 2026.12.15 2주(5일)
 
 - 6일차 : [https://velog.io/@ryana/Day-06](https://velog.io/@ryana/Day-06)

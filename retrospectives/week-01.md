@@ -1,4 +1,4 @@
->![](https://velog.velcdn.com/images/ryana/post/e5622d83-96b5-439f-b398-8918f28bdb5f/image.png)
+![12월 1주차 회고록](https://raw.githubusercontent.com/ryan041621/devlog-images/main/retrospectives/week-01-cover.png)
 
 ## 2026.12.02 ~ 2026.12.08 1주(5일)
 - 1일차 : https://velog.io/@ryana/Day-01
