@@ -7,3 +7,4 @@
 - `chamsae/YYYY-MM-DD/` : 참새 키우기 개발일지(MD)와 그림 (원본은 비공개 저장소 `1_app_bangchi_1`의 `docs/reports/`)
 - `food-diary/YYYY-MM-DD/` : 푸드다이어리 개발일지 MD·진척률 그림·일차별 ZIP (저장소 `food-diary`의 `docs/reports/`와 같은 파일을 두 곳에 함께 둔다)
 - [Bootcamp](./Bootcamp/) — AI 부트캠프 벨로그 수업 썸네일 (1~120일차, 20일 단위 폴더)
+- [바이브코딩](./바이브코딩/) — 벨로그 바이브코딩 프로젝트 글 썸네일
