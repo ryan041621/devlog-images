@@ -28,3 +28,8 @@ AIO 5th Bootcamp · Weekly Retrospectives
 - 회고 내용은 작성자의 원문을 유지한다.
 - 교육과정은 벨로그 학습 기록을 기반으로 재구성한 것이며, 공식 교육과정이나 숙련도 평가와는 다를 수 있다.
 - 매주 `week-NN.md` 파일을 추가하고 이 README의 목차와 누적 학습 기술을 갱신한다.
+
+## 회고록 작성 지침 및 양식
+
+- [AGENTS.md](./AGENTS.md): AI 작업 지침 및 검증 체크리스트
+- [TEMPLATE.md](./TEMPLATE.md): 주간 회고록 Markdown 양식
