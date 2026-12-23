@@ -1,12 +1,21 @@
 # 부트캠프 Velog 썸네일 프롬프트
 
-새 채팅을 시작할 때는 첫 번째 프롬프트를 붙여 넣고, 같은 채팅에서 다음 썸네일을 요청할 때는 두 번째 프롬프트의 링크만 바꿔 주세요. [Day 15 썸네일](./Day-15.png)을 함께 첨부하면 캐릭터와 구도를 참고하기 좋아요.
+새 채팅에서는 첫 번째 프롬프트를 한 번 붙여 넣어 주세요. 이후에는 두 번째 프롬프트에서 일차만 바꾸면 됩니다. [Day 15 썸네일](./Day-15.png)을 함께 첨부하면 캐릭터와 구도를 참고하기 좋아요.
 
 ## 1. 최초 설정 프롬프트
 
 ```text
 나는 개발자 부트캠프 수업 내용을 매일 Velog에 기록하고 있어.
-앞으로 내가 Velog 링크를 주면 해당 글을 읽고 수업 내용을 분석해서 썸네일을 만들어줘.
+앞으로 내가 “16일차 썸네일 만들어줘”처럼 일차만 말하면 아래 규칙으로 Velog 주소를 만들고, 해당 글을 읽어 썸네일을 만든 뒤 GitHub에 올려줘.
+
+[120일 과정의 일차별 주소 규칙]
+- 1~99일차는 두 자리(01~99), 100~120일차는 세 자리(100~120)로 표기해줘.
+- Velog 주소와 이미지 파일명, 썸네일의 DAY 표기에 같은 번호를 사용해줘.
+- 7일차 → https://velog.io/@ryana/Day-07 → Bootcamp/Day-07.png
+- 16일차 → https://velog.io/@ryana/Day-16 → Bootcamp/Day-16.png
+- 100일차 → https://velog.io/@ryana/Day-100 → Bootcamp/Day-100.png
+- 120일차 → https://velog.io/@ryana/Day-120 → Bootcamp/Day-120.png
+- 게시글이 없거나 본문을 읽을 수 없으면 썸네일 생성과 업로드를 멈추고 알려줘.
 
 [기존 디자인 참고]
 https://github.com/ryan041621/devlog-images/tree/main/Bootcamp
@@ -48,8 +57,7 @@ https://github.com/ryan041621/devlog-images/tree/main/Bootcamp
 
 저장소: https://github.com/ryan041621/devlog-images
 브랜치: main
-저장 경로: Bootcamp/Day-NN.png
-파일명 예시: Day-16.png, Day-17.png
+저장 경로: Bootcamp/Day-{번호}.png
 
 6. 작업 완료 후 이미지와 다운로드 링크 제공
 
@@ -60,8 +68,5 @@ Velog 소개글 및 미리보기 문구는 내가 직접 작성하므로
 ## 2. 매일 사용할 프롬프트
 
 ```text
-https://velog.io/@ryana/Day-16
-
-기존 부트캠프 시리즈 양식으로 썸네일 만들어줘.
-깃허브에도 등록해줘.
+16일차 썸네일 만들어줘
 ```
