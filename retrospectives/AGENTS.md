@@ -2,6 +2,8 @@
 
 ## 1. 적용 범위와 기준
 
+- [저장소 공통 GitHub 작업 지침](../AGENTS.md)을 함께 적용한다. 사용자 PC를 조작하지 않고 ChatGPT 클라우드 환경에서 작업한다.
+
 - 프로젝트: AIO 5기 AI 멀티 에이전트 오케스트레이션 부트캠프 주간 회고록.
 - 저장소: `ryan041621/devlog-images`, 브랜치: `main`, 작업 경로: `retrospectives/`.
 - 벨로그 계정: `https://velog.io/@ryana`.
