@@ -1,4 +1,4 @@
-![12월 1주차 회고록](https://raw.githubusercontent.com/ryan041621/devlog-images/main/retrospectives/2026-12/week-01-cover.png)
+[SK네트웍스 Family 엔코아AI캠퍼스] AI 오케스트레이션 캠프 5기_12월 1주차 회고
 
 ## 2026.12.02 ~ 2026.12.08 1주(5일)
 - 1일차 : https://velog.io/@ryana/Day-01
